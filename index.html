@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Máscara</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <div id="form">
+        <form action="" id="formulario">
+            <label for="Nome">Nome:</label>
+            <input type="text" id="nome" required>
+
+            <label for="Endereço">Endereço:</label>
+            <input type="text" id="Endereco" required>
+
+            <label for="CEP">CEP:</label>
+            <input type="text" id="cep" class="travanum" minlength="10" maxlength="10" oninput="mascara_cep()" required>
+            
+            <label for="CPF">CPF:</label>
+            <input type="text" id="CPF" class="travanum" minlength="14" maxlength="14" oninput="mascara_cpf()" required>
+
+            <label for="Tel">Telefone:</label>
+            <input type="tel" id="Tel" class="travanum" minlength="16" maxlength="16" oninput="telefone()" required>
+            
+            <label for="CNPJ">CNPJ:</label>
+            <input type="text" id="CNPJ" class="travanum" minlength="17" maxlength="17" oninput="mascara_cnpj()" required>
+
+            <label for="CODIGO">Codigo:</label>
+            <input type="text" id="Cod" class="travanum" minlength="20" maxlength="20" oninput="mascara_codigo()" required>
+
+            <button id="button">Enviar</button>
+        </form>
+    </div>
+    <p id="enviar">Enviado Com Sucesso!</p>
+</body>
+
+</html>
